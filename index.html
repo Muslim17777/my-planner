@@ -12,6 +12,18 @@ nav{display:flex;gap:8px;overflow:auto;margin:0 0 18px}nav button{flex:1;white-s
 .panel{background:var(--card);border:1px solid #26314b;border-radius:18px;padding:16px;margin-bottom:12px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat{background:var(--card2);border-radius:14px;padding:13px 10px}.stat strong{font-size:23px;display:block}.stat span{font-size:12px;color:var(--muted)}
 .row{display:flex;gap:10px;align-items:center}.row>*{min-width:0}.task{display:flex;gap:12px;align-items:flex-start}.check{width:24px;height:24px;border:2px solid #667798;border-radius:8px;background:transparent;flex-shrink:0;margin-top:2px}.check.done{background:var(--green);border-color:var(--green);color:#10251c}.task-title{font-weight:650;line-height:1.35}.task-title.done{text-decoration:line-through;color:var(--muted)}.desc{color:var(--muted);font-size:13px;margin-top:5px;line-height:1.4}.meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}.tag{font-size:11px;padding:5px 8px;border-radius:8px;background:#263453;color:#c8d5f5}.tag.high{color:#ffb5bd;background:#492536}.tag.low{color:#b4edcf;background:#1d403b}.tag.late{color:#ff9daa;background:#492536}
 button,input,textarea,select{font:inherit}input,textarea,select{width:100%;padding:12px;border:1px solid #34415e;border-radius:12px;background:#0f1729;color:var(--text);margin:6px 0 12px}label{font-size:13px;color:var(--muted)}textarea{min-height:75px;resize:vertical}.primary{border:0;background:var(--accent);color:#10172a;font-weight:700;border-radius:13px;padding:13px 16px;width:100%}.secondary{border:1px solid #34415e;background:#172139;color:var(--text);border-radius:12px;padding:10px 12px}.danger{color:#ff9daa}.section-title{font-size:18px;font-weight:700;margin:5px 0 13px}.empty{text-align:center;color:var(--muted);padding:30px 12px}.bottom{position:fixed;bottom:0;left:0;right:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#0b1020dd;backdrop-filter:blur(15px);max-width:680px;margin:auto}.bottom button{box-shadow:0 8px 24px #0005}.hide{display:none!important}.calendar-list{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;text-align:center}.day{padding:8px 0;border-radius:9px;color:var(--muted);font-size:13px}.day.today{background:#2b3c61;color:white}.day.has{border:1px solid var(--accent);color:#dbe4ff}.dayname{font-size:10px;color:var(--muted);padding:5px 0}
+
+dialog#editor{max-height:85dvh;overflow-y:auto;overscroll-behavior:contain;margin:auto}
+dialog#editor::backdrop{background:rgba(3,7,18,.72);backdrop-filter:blur(4px)}
+dialog#editor form{display:flex;flex-direction:column;gap:2px}
+dialog#editor form>.row{display:flex;align-items:center;margin-bottom:8px}
+dialog#editor form>.row>div{flex:1;min-width:0}
+dialog#editor label{display:block;margin-top:8px}
+dialog#editor input,dialog#editor textarea,dialog#editor select{display:block;width:100%;min-width:0;margin:6px 0 10px}
+dialog#editor .primary,dialog#editor .secondary{width:100%;min-height:48px;white-space:normal;line-height:1.25}
+dialog#editor .row:has(#deadline){display:block}
+dialog#editor .row:has(#deadline)>div{width:100%;margin-bottom:6px}
+@media(max-width:520px){dialog#editor{width:calc(100% - 24px);padding:16px;border-radius:18px}dialog#editor form>.row:has(#formTitle){display:flex;flex-direction:row}dialog#editor form>.row:has(#deadline){display:block}dialog#editor form>.row:has(#deadline)>div{display:block;width:100%}dialog#editor textarea{min-height:68px}}
 </style>
 </head>
 <body>
